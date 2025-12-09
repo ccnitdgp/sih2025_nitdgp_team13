@@ -1,4 +1,19 @@
+# METRO MIND
 
+**Team:** Stellar  
+
+**PS ID:** 25081  
+**PS Organisation:** Government of Kerala  
+
+**Institute:** Indira Gandhi Delhi Technical University for Women, Delhi  
+
+## Team Members
+- Suhaani Agarwal (Team Lead)  
+- Shivangi Bisht  
+- Sakshi Aggarwal  
+- Shubhika Jain  
+- Hiya Wadhwa  
+- Soumya Rai
 
 ## 🧑‍💻 Setup Instructions
 
