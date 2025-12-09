@@ -1,0 +1,14 @@
+[
+  {
+    "name": "muttom",
+    "location": "kochi",
+    "cleaning_bays": null,
+    "maintenance_bays": 1,
+    "stabling_tracks": 13,
+    "inspection_lines": 5,
+    "washing_lines": 1,
+    "lifting_bays": null,
+    "max_capacity_trains": 25,
+    "operational_hours": "18"
+  }
+]

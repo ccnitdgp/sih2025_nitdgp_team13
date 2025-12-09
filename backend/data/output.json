@@ -1,0 +1,1102 @@
+{
+  "readiness_scores": [
+    {
+      "train_id": "TM001",
+      "score": 80.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 50.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h)",
+        "branding_contracts": "\u2705 Nike: 2.5h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (10986.0/15000 km) | \u2705 brake_pad: Good (8465.0/13000 km) | \u2705 hvac: Good (9737.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (31 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h) | \u2705 Nike: 2.5h/day needed | \u2705 bogie: Good (10986.0/15000 km) | \u2705 brake_pad: Good (8465.0/13000 km) | \u2705 hvac: Good (9737.0/15000 km) | \ud83d\udea8 Cleaning overdue (31 days since last cleaning)",
+        "summary": "\ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM002",
+      "score": 62.0,
+      "breakdown": {
+        "fitness_certificates": 0,
+        "job_cards": 90.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u274c Expired certificates: signalling",
+        "job_cards": "\ud83d\udd37 Low: Interior deep cleaning (2.1h)",
+        "branding_contracts": "\u2705 Apple: 2.0h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (5976.0/15000 km) | \u2705 brake_pad: Good (6284.0/13000 km) | \u2705 hvac: Good (6826.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (16 days since last cleaning)",
+        "combined": "\u274c Expired certificates: signalling | \ud83d\udd37 Low: Interior deep cleaning (2.1h) | \u2705 Apple: 2.0h/day needed | \u2705 bogie: Good (5976.0/15000 km) | \u2705 brake_pad: Good (6284.0/13000 km) | \u2705 hvac: Good (6826.0/15000 km) | \ud83d\udea8 Cleaning overdue (16 days since last cleaning)",
+        "summary": "\u274c Expired certificates | \ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM003",
+      "score": 58.75,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 37.5,
+        "branding_contracts": 100,
+        "mileage_balancing": 12.5,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\ud83d\udea8 bogie: Critical (14800.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12900.0/13000 km) | \ud83d\udea8 hvac: Critical (14900.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (13 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h) | \u2705 No branding contracts | \ud83d\udea8 bogie: Critical (14800.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12900.0/13000 km) | \ud83d\udea8 hvac: Critical (14900.0/15000 km) | \ud83d\udea8 Cleaning overdue (13 days since last cleaning)",
+        "summary": "\ud83d\udd36 Needs attention"
+      }
+    },
+    {
+      "train_id": "TM004",
+      "score": 65.25,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 37.5,
+        "branding_contracts": 100,
+        "mileage_balancing": 45.0,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\ud83d\udd36 bogie: Notice (12770.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12385.0/13000 km) | \u2705 hvac: Good (11254.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (36 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h) | \u2705 No branding contracts | \ud83d\udd36 bogie: Notice (12770.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12385.0/13000 km) | \u2705 hvac: Good (11254.0/15000 km) | \ud83d\udea8 Cleaning overdue (36 days since last cleaning)",
+        "summary": "\ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM005",
+      "score": 72.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 90.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 0,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\ud83d\udd37 Low: Safety system check (1.5h)",
+        "branding_contracts": "\u2705 Pepsi: 1.3h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (8000.0/15000 km) | \u274c brake_pad: Overdue (13100.0/13000 km) | \u2705 hvac: Good (7500.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (37 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \ud83d\udd37 Low: Safety system check (1.5h) | \u2705 Pepsi: 1.3h/day needed | \u2705 bogie: Good (8000.0/15000 km) | \u274c brake_pad: Overdue (13100.0/13000 km) | \u2705 hvac: Good (7500.0/15000 km) | \ud83d\udea8 Cleaning overdue (37 days since last cleaning)",
+        "summary": "\u274c Overdue maintenance | \ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM006",
+      "score": 59.9,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 50.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 24.5,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: HVAC system maintenance (4.5h)",
+        "branding_contracts": "\u274c Apple: Deadline passed",
+        "mileage_balancing": "\u26a0\ufe0f bogie: Warning (13543.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12649.0/13000 km) | \u26a0\ufe0f hvac: Warning (13762.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (18 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: HVAC system maintenance (4.5h) | \u274c Apple: Deadline passed | \u26a0\ufe0f bogie: Warning (13543.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12649.0/13000 km) | \u26a0\ufe0f hvac: Warning (13762.0/15000 km) | \ud83d\udea8 Cleaning overdue (18 days since last cleaning)",
+        "summary": "\ud83d\udd36 Needs attention"
+      }
+    },
+    {
+      "train_id": "TM007",
+      "score": 75.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 100,
+        "branding_contracts": 100,
+        "mileage_balancing": 0,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u2705 No open job cards",
+        "branding_contracts": "\u2705 Samsung: 2.1h/day needed",
+        "mileage_balancing": "\ud83d\udd36 bogie: Notice (12669.0/15000 km) | \u274c brake_pad: Overdue (13258.0/13000 km) | \ud83d\udd36 hvac: Notice (12973.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (41 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u2705 No open job cards | \u2705 Samsung: 2.1h/day needed | \ud83d\udd36 bogie: Notice (12669.0/15000 km) | \u274c brake_pad: Overdue (13258.0/13000 km) | \ud83d\udd36 hvac: Notice (12973.0/15000 km) | \ud83d\udea8 Cleaning overdue (41 days since last cleaning)",
+        "summary": "\u274c Overdue maintenance | \ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM008",
+      "score": 80.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 100,
+        "branding_contracts": 100,
+        "mileage_balancing": 50.0,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u2705 No open job cards",
+        "branding_contracts": "\u274c McDonald's: Deadline passed",
+        "mileage_balancing": "\u2705 bogie: Good (11600.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12500.0/13000 km) | \u2705 hvac: Good (11900.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (20 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u2705 No open job cards | \u274c McDonald's: Deadline passed | \u2705 bogie: Good (11600.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12500.0/13000 km) | \u2705 hvac: Good (11900.0/15000 km) | \ud83d\udea8 Cleaning overdue (20 days since last cleaning)",
+        "summary": "\ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM009",
+      "score": 92.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 90.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\ud83d\udd37 Low: Interior deep cleaning (2.1h)",
+        "branding_contracts": "\u2705 McDonald's: 3.5h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (5594.0/15000 km) | \u2705 brake_pad: Good (5365.0/13000 km) | \u2705 hvac: Good (5082.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (24 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \ud83d\udd37 Low: Interior deep cleaning (2.1h) | \u2705 McDonald's: 3.5h/day needed | \u2705 bogie: Good (5594.0/15000 km) | \u2705 brake_pad: Good (5365.0/13000 km) | \u2705 hvac: Good (5082.0/15000 km) | \ud83d\udea8 Cleaning overdue (24 days since last cleaning)",
+        "summary": "\u2705 Excellent condition"
+      }
+    },
+    {
+      "train_id": "TM010",
+      "score": 88.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 100,
+        "branding_contracts": 100,
+        "mileage_balancing": 90.0,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u2705 No open job cards",
+        "branding_contracts": "\u274c Pepsi: Deadline passed",
+        "mileage_balancing": "\u2705 bogie: Good (9787.0/15000 km) | \ud83d\udd36 brake_pad: Notice (10131.0/13000 km) | \u2705 hvac: Good (9840.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (18 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u2705 No open job cards | \u274c Pepsi: Deadline passed | \u2705 bogie: Good (9787.0/15000 km) | \ud83d\udd36 brake_pad: Notice (10131.0/13000 km) | \u2705 hvac: Good (9840.0/15000 km) | \ud83d\udea8 Cleaning overdue (18 days since last cleaning)",
+        "summary": "\ud83d\udd35 Good condition"
+      }
+    },
+    {
+      "train_id": "TM011",
+      "score": 78.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 50.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 90.0,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h)",
+        "branding_contracts": "\u2705 Coca Cola: 0.8h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (11700.0/15000 km) | \ud83d\udd36 brake_pad: Notice (10300.0/13000 km) | \u2705 hvac: Good (12000.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (16 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h) | \u2705 Coca Cola: 0.8h/day needed | \u2705 bogie: Good (11700.0/15000 km) | \ud83d\udd36 brake_pad: Notice (10300.0/13000 km) | \u2705 hvac: Good (12000.0/15000 km) | \ud83d\udea8 Cleaning overdue (16 days since last cleaning)",
+        "summary": "\ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM012",
+      "score": 49.9,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 0,
+        "branding_contracts": 100,
+        "mileage_balancing": 24.5,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u274c Critical: Critical brake system failure (7.5h)",
+        "branding_contracts": "\u2705 McDonald's: 1.3h/day needed",
+        "mileage_balancing": "\u26a0\ufe0f bogie: Warning (13907.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12604.0/13000 km) | \u26a0\ufe0f hvac: Warning (13615.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (15 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u274c Critical: Critical brake system failure (7.5h) | \u2705 McDonald's: 1.3h/day needed | \u26a0\ufe0f bogie: Warning (13907.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12604.0/13000 km) | \u26a0\ufe0f hvac: Warning (13615.0/15000 km) | \ud83d\udea8 Cleaning overdue (15 days since last cleaning)",
+        "summary": "\u274c Critical job cards | \ud83d\udd36 Needs attention"
+      }
+    },
+    {
+      "train_id": "TM013",
+      "score": 92.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 90.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\ud83d\udd37 Low: Routine inspection (1.8h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\u2705 bogie: Good (9744.0/15000 km) | \u2705 brake_pad: Good (8338.0/13000 km) | \u2705 hvac: Good (8008.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (32 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \ud83d\udd37 Low: Routine inspection (1.8h) | \u2705 No branding contracts | \u2705 bogie: Good (9744.0/15000 km) | \u2705 brake_pad: Good (8338.0/13000 km) | \u2705 hvac: Good (8008.0/15000 km) | \ud83d\udea8 Cleaning overdue (32 days since last cleaning)",
+        "summary": "\u2705 Excellent condition"
+      }
+    },
+    {
+      "train_id": "TM014",
+      "score": 90.2,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 50.0,
+        "branding_contracts": 120.0,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: HVAC system maintenance (4.5h)",
+        "branding_contracts": "\u26a0\ufe0f Samsung: 4.5h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (6317.0/15000 km) | \u2705 brake_pad: Good (7568.0/13000 km) | \u2705 hvac: Good (6803.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (16 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: HVAC system maintenance (4.5h) | \u26a0\ufe0f Samsung: 4.5h/day needed | \u2705 bogie: Good (6317.0/15000 km) | \u2705 brake_pad: Good (7568.0/13000 km) | \u2705 hvac: Good (6803.0/15000 km) | \ud83d\udea8 Cleaning overdue (16 days since last cleaning)",
+        "summary": "\ud83d\ude80 Branding urgency: 1 | \u2705 Excellent condition"
+      }
+    },
+    {
+      "train_id": "TM015",
+      "score": 68.28,
+      "breakdown": {
+        "fitness_certificates": 0,
+        "job_cards": 81.0,
+        "branding_contracts": 150.0,
+        "mileage_balancing": 63.0,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u274c Expired certificates: rolling_stock",
+        "job_cards": "\ud83d\udd37 Low: Interior deep cleaning (2.1h), Safety system check (1.5h)",
+        "branding_contracts": "\ud83d\udea8 Adidas: 15.0h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (11188.0/15000 km) | \u26a0\ufe0f brake_pad: Warning (11698.0/13000 km) | \ud83d\udd36 hvac: Notice (12265.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (17 days since last cleaning)",
+        "combined": "\u274c Expired certificates: rolling_stock | \ud83d\udd37 Low: Interior deep cleaning (2.1h), Safety system check (1.5h) | \ud83d\udea8 Adidas: 15.0h/day needed | \u2705 bogie: Good (11188.0/15000 km) | \u26a0\ufe0f brake_pad: Warning (11698.0/13000 km) | \ud83d\udd36 hvac: Notice (12265.0/15000 km) | \ud83d\udea8 Cleaning overdue (17 days since last cleaning)",
+        "summary": "\u274c Expired certificates | \ud83d\ude80 Branding urgency: 2 | \ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM016",
+      "score": 76.25,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 37.5,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\u2705 bogie: Good (9765.0/15000 km) | \u2705 brake_pad: Good (8405.0/13000 km) | \u2705 hvac: Good (10201.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (13 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h) | \u2705 No branding contracts | \u2705 bogie: Good (9765.0/15000 km) | \u2705 brake_pad: Good (8405.0/13000 km) | \u2705 hvac: Good (10201.0/15000 km) | \ud83d\udea8 Cleaning overdue (13 days since last cleaning)",
+        "summary": "\ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM017",
+      "score": 57.4,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 25.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 24.5,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h), HVAC system maintenance (4.5h)",
+        "branding_contracts": "\u2705 Burger King: 2.2h/day needed",
+        "mileage_balancing": "\u26a0\ufe0f bogie: Warning (13408.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12733.0/13000 km) | \u26a0\ufe0f hvac: Warning (13046.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (29 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h), HVAC system maintenance (4.5h) | \u2705 Burger King: 2.2h/day needed | \u26a0\ufe0f bogie: Warning (13408.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12733.0/13000 km) | \u26a0\ufe0f hvac: Warning (13046.0/15000 km) | \ud83d\udea8 Cleaning overdue (29 days since last cleaning)",
+        "summary": "\ud83d\udd36 Needs attention"
+      }
+    },
+    {
+      "train_id": "TM018",
+      "score": 46.25,
+      "breakdown": {
+        "fitness_certificates": 0,
+        "job_cards": 37.5,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u274c Expired certificates: rolling_stock, signalling, telecom",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h)",
+        "branding_contracts": "\u2705 Pepsi: 1.8h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (6496.0/15000 km) | \u2705 brake_pad: Good (5548.0/13000 km) | \u2705 hvac: Good (5740.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (13 days since last cleaning)",
+        "combined": "\u274c Expired certificates: rolling_stock, signalling, telecom | \u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h) | \u2705 Pepsi: 1.8h/day needed | \u2705 bogie: Good (6496.0/15000 km) | \u2705 brake_pad: Good (5548.0/13000 km) | \u2705 hvac: Good (5740.0/15000 km) | \ud83d\udea8 Cleaning overdue (13 days since last cleaning)",
+        "summary": "\u274c Expired certificates | \ud83d\udd36 Needs attention"
+      }
+    },
+    {
+      "train_id": "TM019",
+      "score": 93.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 100,
+        "branding_contracts": 100,
+        "mileage_balancing": 90.0,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u2705 No open job cards",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\u2705 bogie: Good (10800.0/15000 km) | \ud83d\udd36 brake_pad: Notice (10100.0/13000 km) | \u2705 hvac: Good (11100.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (13 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u2705 No open job cards | \u2705 No branding contracts | \u2705 bogie: Good (10800.0/15000 km) | \ud83d\udd36 brake_pad: Notice (10100.0/13000 km) | \u2705 hvac: Good (11100.0/15000 km) | \ud83d\udea8 Cleaning overdue (13 days since last cleaning)",
+        "summary": "\u2705 Excellent condition"
+      }
+    },
+    {
+      "train_id": "TM020",
+      "score": 80.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 50.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\u2705 bogie: Good (9589.0/15000 km) | \u2705 brake_pad: Good (8424.0/13000 km) | \u2705 hvac: Good (8078.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (12 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h) | \u2705 No branding contracts | \u2705 bogie: Good (9589.0/15000 km) | \u2705 brake_pad: Good (8424.0/13000 km) | \u2705 hvac: Good (8078.0/15000 km) | \ud83d\udea8 Cleaning overdue (12 days since last cleaning)",
+        "summary": "\ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM021",
+      "score": 95.0,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 100,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u2705 No open job cards",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\u2705 bogie: Good (7534.0/15000 km) | \u2705 brake_pad: Good (6222.0/13000 km) | \u2705 hvac: Good (7819.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (31 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u2705 No open job cards | \u2705 No branding contracts | \u2705 bogie: Good (7534.0/15000 km) | \u2705 brake_pad: Good (6222.0/13000 km) | \u2705 hvac: Good (7819.0/15000 km) | \ud83d\udea8 Cleaning overdue (31 days since last cleaning)",
+        "summary": "\u2705 Excellent condition"
+      }
+    },
+    {
+      "train_id": "TM022",
+      "score": 64.9,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 50.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 24.5,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: HVAC system maintenance (4.5h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\u26a0\ufe0f bogie: Warning (13094.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12503.0/13000 km) | \u26a0\ufe0f hvac: Warning (13493.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (32 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: HVAC system maintenance (4.5h) | \u2705 No branding contracts | \u26a0\ufe0f bogie: Warning (13094.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12503.0/13000 km) | \u26a0\ufe0f hvac: Warning (13493.0/15000 km) | \ud83d\udea8 Cleaning overdue (32 days since last cleaning)",
+        "summary": "\ud83d\udfe1 Moderate condition"
+      }
+    },
+    {
+      "train_id": "TM023",
+      "score": 83.34,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 90.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 56.699999999999996,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\ud83d\udd37 Low: Interior deep cleaning (2.1h)",
+        "branding_contracts": "\u2705 Pepsi: 2.5h/day needed",
+        "mileage_balancing": "\ud83d\udd36 bogie: Notice (12109.0/15000 km) | \u26a0\ufe0f brake_pad: Warning (11061.0/13000 km) | \ud83d\udd36 hvac: Notice (12175.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (17 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \ud83d\udd37 Low: Interior deep cleaning (2.1h) | \u2705 Pepsi: 2.5h/day needed | \ud83d\udd36 bogie: Notice (12109.0/15000 km) | \u26a0\ufe0f brake_pad: Warning (11061.0/13000 km) | \ud83d\udd36 hvac: Notice (12175.0/15000 km) | \ud83d\udea8 Cleaning overdue (17 days since last cleaning)",
+        "summary": "\ud83d\udd35 Good condition"
+      }
+    },
+    {
+      "train_id": "TM024",
+      "score": 57.4,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 25.0,
+        "branding_contracts": 100,
+        "mileage_balancing": 24.5,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h), HVAC system maintenance (4.5h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\u26a0\ufe0f bogie: Warning (13593.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12504.0/13000 km) | \u26a0\ufe0f hvac: Warning (13903.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (23 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h), HVAC system maintenance (4.5h) | \u2705 No branding contracts | \u26a0\ufe0f bogie: Warning (13593.0/15000 km) | \ud83d\udea8 brake_pad: Critical (12504.0/13000 km) | \u26a0\ufe0f hvac: Warning (13903.0/15000 km) | \ud83d\udea8 Cleaning overdue (23 days since last cleaning)",
+        "summary": "\ud83d\udd36 Needs attention"
+      }
+    },
+    {
+      "train_id": "TM025",
+      "score": 76.25,
+      "breakdown": {
+        "fitness_certificates": 100,
+        "job_cards": 37.5,
+        "branding_contracts": 100,
+        "mileage_balancing": 100,
+        "cleaning_status": 50
+      },
+      "details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\u2705 bogie: Good (10524.0/15000 km) | \u2705 brake_pad: Good (9136.0/13000 km) | \u2705 hvac: Good (9206.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (35 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u26a0\ufe0f High: Software major update (5.1h) | \ud83d\udd36 Medium: Bogie alignment (3.8h) | \u2705 No branding contracts | \u2705 bogie: Good (10524.0/15000 km) | \u2705 brake_pad: Good (9136.0/13000 km) | \u2705 hvac: Good (9206.0/15000 km) | \ud83d\udea8 Cleaning overdue (35 days since last cleaning)",
+        "summary": "\ud83d\udfe1 Moderate condition"
+      }
+    }
+  ],
+  "cleaning_assignments": [
+    {
+      "train_id": "TM013",
+      "start_time": "00:00:00",
+      "end_time": "06:00:00",
+      "crew_assigned": 1,
+      "priority": 92,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM014",
+      "start_time": "00:00:00",
+      "end_time": "05:00:00",
+      "crew_assigned": 3,
+      "priority": 90,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM010",
+      "start_time": "01:00:00",
+      "end_time": "06:00:00",
+      "crew_assigned": 2,
+      "priority": 88,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM023",
+      "start_time": "05:00:00",
+      "end_time": "08:00:00",
+      "crew_assigned": 3,
+      "priority": 83,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM001",
+      "start_time": "06:00:00",
+      "end_time": "09:00:00",
+      "crew_assigned": 1,
+      "priority": 80,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM008",
+      "start_time": "06:00:00",
+      "end_time": "12:00:00",
+      "crew_assigned": 2,
+      "priority": 80,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM020",
+      "start_time": "08:00:00",
+      "end_time": "12:00:00",
+      "crew_assigned": 3,
+      "priority": 80,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM011",
+      "start_time": "09:00:00",
+      "end_time": "14:00:00",
+      "crew_assigned": 1,
+      "priority": 78,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM016",
+      "start_time": "12:00:00",
+      "end_time": "15:00:00",
+      "crew_assigned": 2,
+      "priority": 76,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM025",
+      "start_time": "12:00:00",
+      "end_time": "14:00:00",
+      "crew_assigned": 3,
+      "priority": 76,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM004",
+      "start_time": "14:00:00",
+      "end_time": "20:00:00",
+      "crew_assigned": 1,
+      "priority": 65,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM022",
+      "start_time": "14:00:00",
+      "end_time": "18:00:00",
+      "crew_assigned": 3,
+      "priority": 64,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM006",
+      "start_time": "15:00:00",
+      "end_time": "18:00:00",
+      "crew_assigned": 2,
+      "priority": 59,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM003",
+      "start_time": "18:00:00",
+      "end_time": "23:00:00",
+      "crew_assigned": 2,
+      "priority": 58,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM017",
+      "start_time": "18:00:00",
+      "end_time": "22:00:00",
+      "crew_assigned": 3,
+      "priority": 57,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM021",
+      "start_time": "20:00:00",
+      "end_time": "00:00:00",
+      "crew_assigned": 1,
+      "priority": 95,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM019",
+      "start_time": "20:00:00",
+      "end_time": "01:00:00",
+      "crew_assigned": 2,
+      "priority": 93,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM009",
+      "start_time": "20:00:00",
+      "end_time": "00:00:00",
+      "crew_assigned": 3,
+      "priority": 92,
+      "reason": "Overdue for cleaning"
+    },
+    {
+      "train_id": "TM024",
+      "start_time": "20:00:00",
+      "end_time": "22:00:00",
+      "crew_assigned": 1,
+      "priority": 57,
+      "reason": "Overdue for cleaning"
+    }
+  ],
+  "parking_assignments": [
+    {
+      "train_id": "TM018",
+      "track_id": "IBL01",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": [
+        "IBL01"
+      ]
+    },
+    {
+      "train_id": "TM012",
+      "track_id": "IBL02",
+      "position_in_track": 1,
+      "moves_required": 6,
+      "shunting_path": [
+        "IBL04",
+        "IBL04_NODE",
+        "IBL_CONVERGE_2",
+        "IBL_MAIN_CONVERGE",
+        "IBL_CONVERGE_1",
+        "IBL01_NODE",
+        "IBL02"
+      ]
+    },
+    {
+      "train_id": "TM002",
+      "track_id": "IBL03",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": [
+        "IBL03"
+      ]
+    },
+    {
+      "train_id": "TM015",
+      "track_id": "IBL04",
+      "position_in_track": 1,
+      "moves_required": 6,
+      "shunting_path": [
+        "IBL02",
+        "IBL02_NODE",
+        "IBL_CONVERGE_1",
+        "IBL_MAIN_CONVERGE",
+        "IBL_CONVERGE_2",
+        "IBL03_NODE",
+        "IBL04"
+      ]
+    },
+    {
+      "train_id": "TM005",
+      "track_id": "IBL05",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM021",
+      "track_id": "PT01",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM025",
+      "track_id": "PT01",
+      "position_in_track": 2,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM019",
+      "track_id": "PT02",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM007",
+      "track_id": "PT02",
+      "position_in_track": 2,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM009",
+      "track_id": "PT03",
+      "position_in_track": 1,
+      "moves_required": 6,
+      "shunting_path": [
+        "PT02",
+        "PT02_NODE",
+        "PARK_CONVERGE_1",
+        "PARK_MAIN_CONVERGE_1",
+        "PARK_CONVERGE_2",
+        "PT03_NODE",
+        "PT03"
+      ]
+    },
+    {
+      "train_id": "TM004",
+      "track_id": "PT03",
+      "position_in_track": 2,
+      "moves_required": 0,
+      "shunting_path": [
+        "PT03"
+      ]
+    },
+    {
+      "train_id": "TM013",
+      "track_id": "PT04",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": [
+        "PT04"
+      ]
+    },
+    {
+      "train_id": "TM022",
+      "track_id": "PT04",
+      "position_in_track": 2,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM014",
+      "track_id": "PT05",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": [
+        "PT05"
+      ]
+    },
+    {
+      "train_id": "TM006",
+      "track_id": "PT05",
+      "position_in_track": 2,
+      "moves_required": 2,
+      "shunting_path": [
+        "PT06",
+        "PT06_NODE",
+        "PT05"
+      ]
+    },
+    {
+      "train_id": "TM010",
+      "track_id": "PT06",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM003",
+      "track_id": "PT06",
+      "position_in_track": 2,
+      "moves_required": 8,
+      "shunting_path": [
+        "PT11",
+        "PT11_NODE",
+        "PARK_CONVERGE_6",
+        "PARK_MAIN_CONVERGE_3",
+        "MAIN_FUNNEL",
+        "PARK_MAIN_CONVERGE_2",
+        "PARK_CONVERGE_3",
+        "PT05_NODE",
+        "PT06"
+      ]
+    },
+    {
+      "train_id": "TM023",
+      "track_id": "PT07",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": [
+        "PT07"
+      ]
+    },
+    {
+      "train_id": "TM017",
+      "track_id": "PT07",
+      "position_in_track": 2,
+      "moves_required": 8,
+      "shunting_path": [
+        "PT09",
+        "PT09_NODE",
+        "PARK_CONVERGE_5",
+        "PARK_MAIN_CONVERGE_3",
+        "MAIN_FUNNEL",
+        "PARK_MAIN_CONVERGE_2",
+        "PARK_CONVERGE_4",
+        "PT07_NODE",
+        "PT07"
+      ]
+    },
+    {
+      "train_id": "TM001",
+      "track_id": "PT08",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM024",
+      "track_id": "PT08",
+      "position_in_track": 2,
+      "moves_required": 8,
+      "shunting_path": [
+        "PT01",
+        "PT01_NODE",
+        "PARK_CONVERGE_1",
+        "PARK_MAIN_CONVERGE_1",
+        "MAIN_FUNNEL",
+        "PARK_MAIN_CONVERGE_2",
+        "PARK_CONVERGE_4",
+        "PT07_NODE",
+        "PT08"
+      ]
+    },
+    {
+      "train_id": "TM008",
+      "track_id": "PT09",
+      "position_in_track": 1,
+      "moves_required": 8,
+      "shunting_path": [
+        "PT08",
+        "PT08_NODE",
+        "PARK_CONVERGE_4",
+        "PARK_MAIN_CONVERGE_2",
+        "MAIN_FUNNEL",
+        "PARK_MAIN_CONVERGE_3",
+        "PARK_CONVERGE_5",
+        "PT09_NODE",
+        "PT09"
+      ]
+    },
+    {
+      "train_id": "TM020",
+      "track_id": "PT10",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM011",
+      "track_id": "PT11",
+      "position_in_track": 1,
+      "moves_required": 0,
+      "shunting_path": []
+    },
+    {
+      "train_id": "TM016",
+      "track_id": "PT12",
+      "position_in_track": 1,
+      "moves_required": 6,
+      "shunting_path": [
+        "PT10",
+        "PT10_NODE",
+        "PARK_CONVERGE_5",
+        "PARK_MAIN_CONVERGE_3",
+        "PARK_CONVERGE_6",
+        "PT11_NODE",
+        "PT12"
+      ]
+    }
+  ],
+  "trains_to_ibl": [
+    "TM018",
+    "TM012",
+    "TM002",
+    "TM015",
+    "TM005"
+  ],
+  "trains_to_service": [
+    "TM001",
+    "TM003",
+    "TM004",
+    "TM006",
+    "TM008",
+    "TM009",
+    "TM010",
+    "TM011",
+    "TM013",
+    "TM014",
+    "TM016",
+    "TM017",
+    "TM019",
+    "TM020",
+    "TM021",
+    "TM022",
+    "TM023",
+    "TM025"
+  ],
+  "trains_to_standby": [
+    "TM024",
+    "TM007"
+  ],
+  "explanation": {
+    "summary": "\ud83d\ude86 Optimization complete. 18 trains selected for service, 2 for standby, and 5 for IBL.",
+    "trains_to_ibl_reasons": {
+      "TM018": [
+        "\u274c Expired rolling_stock fitness certificate",
+        "\u274c Expired signalling fitness certificate",
+        "\u274c Expired telecom fitness certificate"
+      ],
+      "TM012": [
+        "\u274c Critical job card: Critical brake system failure"
+      ],
+      "TM002": [
+        "\u274c Expired signalling fitness certificate"
+      ],
+      "TM015": [
+        "\u274c Expired rolling_stock fitness certificate"
+      ],
+      "TM005": [
+        "\u274c Overdue for brake_pad maintenance"
+      ]
+    },
+    "service_train_reasons": {
+      "TM001": [],
+      "TM003": [],
+      "TM004": [],
+      "TM006": [],
+      "TM008": [],
+      "TM009": [
+        "\u2705 High overall readiness score"
+      ],
+      "TM010": [
+        "\u2705 High overall readiness score"
+      ],
+      "TM011": [],
+      "TM013": [
+        "\u2705 High overall readiness score"
+      ],
+      "TM014": [
+        "\u2705 High overall readiness score",
+        "\u26a0\ufe0f Urgent branding commitment for Samsung"
+      ],
+      "TM016": [],
+      "TM017": [],
+      "TM019": [
+        "\u2705 High overall readiness score"
+      ],
+      "TM020": [],
+      "TM021": [
+        "\u2705 High overall readiness score"
+      ],
+      "TM022": [],
+      "TM023": [
+        "\u2705 High overall readiness score"
+      ],
+      "TM025": []
+    },
+    "cleaning_priorities": {
+      "TM001": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 31 days ago (exceeds 7-day threshold)"
+      },
+      "TM003": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 13 days ago (exceeds 7-day threshold)"
+      },
+      "TM004": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 36 days ago (exceeds 7-day threshold)"
+      },
+      "TM006": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 18 days ago (exceeds 7-day threshold)"
+      },
+      "TM007": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 41 days ago (exceeds 7-day threshold)"
+      },
+      "TM008": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 20 days ago (exceeds 7-day threshold)"
+      },
+      "TM009": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 24 days ago (exceeds 7-day threshold)"
+      },
+      "TM010": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 18 days ago (exceeds 7-day threshold)"
+      },
+      "TM011": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 16 days ago (exceeds 7-day threshold)"
+      },
+      "TM013": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 32 days ago (exceeds 7-day threshold)"
+      },
+      "TM014": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 16 days ago (exceeds 7-day threshold)"
+      },
+      "TM016": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 13 days ago (exceeds 7-day threshold)"
+      },
+      "TM017": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 29 days ago (exceeds 7-day threshold)"
+      },
+      "TM019": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 13 days ago (exceeds 7-day threshold)"
+      },
+      "TM020": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 12 days ago (exceeds 7-day threshold)"
+      },
+      "TM021": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 31 days ago (exceeds 7-day threshold)"
+      },
+      "TM022": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 32 days ago (exceeds 7-day threshold)"
+      },
+      "TM023": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 17 days ago (exceeds 7-day threshold)"
+      },
+      "TM024": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 23 days ago (exceeds 7-day threshold)"
+      },
+      "TM025": {
+        "priority": "\ud83d\udea8 High",
+        "reason": "Last cleaned 35 days ago (exceeds 7-day threshold)"
+      }
+    },
+    "parking_optimization": "Total shunting moves required: 29"
+  },
+  "total_shunting_moves": 58,
+  "metadata": {
+    "solver_status": "OPTIMAL",
+    "objective_value": 143894.0,
+    "wall_time": 0.01659,
+    "required_trains": 18,
+    "standby_trains": 1
+  }
+}

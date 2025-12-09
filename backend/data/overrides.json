@@ -1,0 +1,274 @@
+[
+  {
+    "timestamp": "2025-09-24T21:13:48.945050",
+    "from_train": {
+      "train_id": "TM001",
+      "bay": "PT10",
+      "bay_position": 1,
+      "readiness": 87.3,
+      "readiness_summary": "\u2705 Excellent condition",
+      "readiness_details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\ud83d\udd37 Low: Dashboard polishing (2.7977077859981883h), Interior cleaning (4.679603334496471h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\ud83d\udd36 bogie: Notice (12113.583751768088/15000 km) | \u2705 brake_pad: Good (6205.685517071858/13000 km) | \u2705 hvac: Good (11200.785259340117/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (8 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \ud83d\udd37 Low: Dashboard polishing (2.7977077859981883h), Interior cleaning (4.679603334496471h) | \u2705 No branding contracts | \ud83d\udd36 bogie: Notice (12113.583751768088/15000 km) | \u2705 brake_pad: Good (6205.685517071858/13000 km) | \u2705 hvac: Good (11200.785259340117/15000 km) | \ud83d\udea8 Cleaning overdue (8 days since last cleaning)",
+        "summary": "\u2705 Excellent condition"
+      },
+      "departure_slot": 10,
+      "departure_order": 10,
+      "departure_time": "09:00",
+      "needs_shunting": false,
+      "is_priority_slot": false,
+      "optimization_score": "CP-SAT Optimized",
+      "scheduling_rationale": {
+        "primary_reason": "optimal_position_no_shunting",
+        "secondary_factors": [
+          "Front position bonus: 800 optimization points"
+        ],
+        "readiness_advantage": "",
+        "position_advantage": "Front position in bay PT10 requires no shunting operations",
+        "shunting_benefit": "Avoids shunting penalty (5000 points)",
+        "slot_assignment_reason": "Assigned slot #10 based on optimization ranking",
+        "layer1_considerations": "Had urgent issues in Layer 1"
+      }
+    },
+    "to_train": {
+      "train_id": "TM004",
+      "readiness": 86.5,
+      "readiness_summary": "\u2705 Excellent condition",
+      "bay": "PT11",
+      "bay_position": 1,
+      "status": "standby",
+      "reason": "Not selected - on standby for the day",
+      "scheduling_rationale": {
+        "primary_reason": "insufficient_optimization_score",
+        "readiness_factor": "Combined readiness and position score insufficient for top 8 slots",
+        "position_factor": "",
+        "shunting_factor": "",
+        "alternative_selected": "",
+        "layer1_considerations": ""
+      }
+    },
+    "reason": "this would reduce shunting"
+  },
+  {
+    "timestamp": "2025-09-29T19:08:34.677891",
+    "from_train": {
+      "train_id": "TM015",
+      "bay": "PT09",
+      "bay_position": 1,
+      "readiness": 87.5,
+      "readiness_summary": "\u2705 Excellent condition",
+      "readiness_details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\ud83d\udd36 Medium: Seat upholstery repair (5.80630036231696h)",
+        "branding_contracts": "\u2705 Samsung: 0.6h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (11105.025343971714/15000 km) | \u2705 brake_pad: Good (6947.657396036129/13000 km) | \u2705 hvac: Good (10738.080692903743/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (11 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \ud83d\udd36 Medium: Seat upholstery repair (5.80630036231696h) | \u2705 Samsung: 0.6h/day needed | \u2705 bogie: Good (11105.025343971714/15000 km) | \u2705 brake_pad: Good (6947.657396036129/13000 km) | \u2705 hvac: Good (10738.080692903743/15000 km) | \ud83d\udea8 Cleaning overdue (11 days since last cleaning)",
+        "summary": "\u2705 Excellent condition"
+      },
+      "departure_slot": 10,
+      "departure_order": 10,
+      "departure_time": "09:00",
+      "needs_shunting": false,
+      "is_priority_slot": false,
+      "optimization_score": "CP-SAT Optimized",
+      "scheduling_rationale": {
+        "primary_reason": "optimal_position_no_shunting",
+        "secondary_factors": [
+          "Front position bonus: 800 optimization points"
+        ],
+        "readiness_advantage": "",
+        "position_advantage": "Front position in bay PT09 requires no shunting operations",
+        "shunting_benefit": "Avoids shunting penalty (5000 points)",
+        "slot_assignment_reason": "Assigned slot #10 based on optimization ranking",
+        "layer1_considerations": "Had urgent issues in Layer 1"
+      }
+    },
+    "to_train": {
+      "train_id": "TM022",
+      "readiness": 84,
+      "readiness_summary": "\u2705 Excellent condition",
+      "bay": "PT12",
+      "bay_position": 1,
+      "status": "standby",
+      "reason": "Not selected - on standby for the day",
+      "scheduling_rationale": {
+        "primary_reason": "insufficient_optimization_score",
+        "readiness_factor": "Combined readiness and position score insufficient for top 8 slots",
+        "position_factor": "",
+        "shunting_factor": "",
+        "alternative_selected": "",
+        "layer1_considerations": ""
+      }
+    },
+    "reason": "to minimize shunting"
+  },
+  {
+    "timestamp": "2025-09-29T20:17:19.373843",
+    "from_train": {
+      "train_id": "TM001",
+      "bay": "PT10",
+      "bay_position": 1,
+      "readiness": 87.3,
+      "readiness_summary": "\u2705 Excellent condition",
+      "readiness_details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\ud83d\udd37 Low: Dashboard polishing (2.7977077859981883h), Interior cleaning (4.679603334496471h)",
+        "branding_contracts": "\u2705 No branding contracts",
+        "mileage_balancing": "\ud83d\udd36 bogie: Notice (12113.583751768088/15000 km) | \u2705 brake_pad: Good (6205.685517071858/13000 km) | \u2705 hvac: Good (11200.785259340117/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (9 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \ud83d\udd37 Low: Dashboard polishing (2.7977077859981883h), Interior cleaning (4.679603334496471h) | \u2705 No branding contracts | \ud83d\udd36 bogie: Notice (12113.583751768088/15000 km) | \u2705 brake_pad: Good (6205.685517071858/13000 km) | \u2705 hvac: Good (11200.785259340117/15000 km) | \ud83d\udea8 Cleaning overdue (9 days since last cleaning)",
+        "summary": "\u2705 Excellent condition"
+      },
+      "departure_slot": 10,
+      "departure_order": 10,
+      "departure_time": "09:00",
+      "needs_shunting": false,
+      "is_priority_slot": false,
+      "optimization_score": "CP-SAT Optimized",
+      "scheduling_rationale": {
+        "primary_reason": "optimal_position_no_shunting",
+        "secondary_factors": [
+          "Front position bonus: 800 optimization points"
+        ],
+        "readiness_advantage": "",
+        "position_advantage": "Front position in bay PT10 requires no shunting operations",
+        "shunting_benefit": "Avoids shunting penalty (5000 points)",
+        "slot_assignment_reason": "Assigned slot #10 based on optimization ranking",
+        "layer1_considerations": "Had urgent issues in Layer 1"
+      }
+    },
+    "to_train": {
+      "train_id": "TM004",
+      "readiness": 84,
+      "readiness_summary": "\u2705 Excellent condition",
+      "bay": "PT11",
+      "bay_position": 1,
+      "status": "standby",
+      "reason": "Not selected - on standby for the day",
+      "scheduling_rationale": {
+        "primary_reason": "insufficient_optimization_score",
+        "readiness_factor": "Combined readiness and position score insufficient for top 8 slots",
+        "position_factor": "",
+        "shunting_factor": "",
+        "alternative_selected": "",
+        "layer1_considerations": ""
+      }
+    },
+    "reason": "to minimize shunting"
+  },
+  {
+    "timestamp": "2025-09-29T20:19:27.606969",
+    "from_train": {
+      "train_id": "TM015",
+      "bay": "PT09",
+      "bay_position": 1,
+      "readiness": 87.5,
+      "readiness_summary": "\u2705 Excellent condition",
+      "readiness_details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\ud83d\udd36 Medium: Seat upholstery repair (5.80630036231696h)",
+        "branding_contracts": "\u2705 Samsung: 0.6h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (11105.025343971714/15000 km) | \u2705 brake_pad: Good (6947.657396036129/13000 km) | \u2705 hvac: Good (10738.080692903743/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (11 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \ud83d\udd36 Medium: Seat upholstery repair (5.80630036231696h) | \u2705 Samsung: 0.6h/day needed | \u2705 bogie: Good (11105.025343971714/15000 km) | \u2705 brake_pad: Good (6947.657396036129/13000 km) | \u2705 hvac: Good (10738.080692903743/15000 km) | \ud83d\udea8 Cleaning overdue (11 days since last cleaning)",
+        "summary": "\u2705 Excellent condition"
+      },
+      "departure_slot": 10,
+      "departure_order": 10,
+      "departure_time": "09:00",
+      "needs_shunting": false,
+      "is_priority_slot": false,
+      "optimization_score": "CP-SAT Optimized",
+      "scheduling_rationale": {
+        "primary_reason": "optimal_position_no_shunting",
+        "secondary_factors": [
+          "Front position bonus: 800 optimization points"
+        ],
+        "readiness_advantage": "",
+        "position_advantage": "Front position in bay PT09 requires no shunting operations",
+        "shunting_benefit": "Avoids shunting penalty (5000 points)",
+        "slot_assignment_reason": "Assigned slot #10 based on optimization ranking",
+        "layer1_considerations": "Had urgent issues in Layer 1"
+      }
+    },
+    "to_train": {
+      "train_id": "TM006",
+      "readiness": 77.5,
+      "readiness_summary": "\ud83d\udfe1 Good condition",
+      "bay": "PT05",
+      "bay_position": 2,
+      "status": "standby",
+      "reason": "Not selected - on standby for the day",
+      "scheduling_rationale": {
+        "primary_reason": "better_alternative_available",
+        "readiness_factor": "",
+        "position_factor": "",
+        "shunting_factor": "",
+        "alternative_selected": "Train(s) ['TM009'] in same bay had better positions and similar/higher readiness",
+        "layer1_considerations": ""
+      }
+    },
+    "reason": "to minimize shunting"
+  },
+  {
+    "timestamp": "2025-12-08T19:24:02.617069",
+    "from_train": {
+      "train_id": "TM010",
+      "bay": "PT01",
+      "bay_position": 1,
+      "readiness": 100,
+      "readiness_summary": "\ud83d\ude80 Branding urgency: 2 | \u2705 Excellent condition",
+      "readiness_details": {
+        "fitness_certificates": "\u2705 All fitness certificates valid",
+        "job_cards": "\u2705 No open job cards",
+        "branding_contracts": "\ud83d\udea8 Pepsi: 170.0h/day needed",
+        "mileage_balancing": "\u2705 bogie: Good (9787.0/15000 km) | \ud83d\udd36 brake_pad: Notice (10131.0/13000 km) | \u2705 hvac: Good (9840.0/15000 km)",
+        "cleaning_status": "\ud83d\udea8 Cleaning overdue (17 days since last cleaning)",
+        "combined": "\u2705 All fitness certificates valid | \u2705 No open job cards | \ud83d\udea8 Pepsi: 170.0h/day needed | \u2705 bogie: Good (9787.0/15000 km) | \ud83d\udd36 brake_pad: Notice (10131.0/13000 km) | \u2705 hvac: Good (9840.0/15000 km) | \ud83d\udea8 Cleaning overdue (17 days since last cleaning)",
+        "summary": "\ud83d\ude80 Branding urgency: 2 | \u2705 Excellent condition"
+      },
+      "departure_slot": 1,
+      "departure_order": 1,
+      "departure_time": "07:30",
+      "needs_shunting": false,
+      "is_priority_slot": true,
+      "optimization_score": "CP-SAT Optimized",
+      "scheduling_rationale": {
+        "primary_reason": "high_readiness_priority_slot",
+        "secondary_factors": [
+          "Front position bonus: 800 optimization points",
+          "Early departure slot #1 provides ranking advantage",
+          "Branding urgency prioritized for peak exposure"
+        ],
+        "readiness_advantage": "High readiness (100%) earned priority slot #1",
+        "position_advantage": "",
+        "shunting_benefit": "",
+        "slot_assignment_reason": "Assigned slot #1 based on optimization ranking",
+        "layer1_considerations": "Had urgent issues in Layer 1"
+      }
+    },
+    "to_train": {
+      "train_id": "TM025",
+      "readiness": 76.25,
+      "readiness_summary": "\ud83d\udfe1 Moderate condition",
+      "bay": "PT01",
+      "bay_position": 2,
+      "status": "standby",
+      "reason": "Not selected - on standby for the day",
+      "scheduling_rationale": {
+        "primary_reason": "better_alternative_available",
+        "readiness_factor": "",
+        "position_factor": "",
+        "shunting_factor": "",
+        "alternative_selected": "Train(s) ['TM010'] in same bay had better positions and similar/higher readiness",
+        "layer1_considerations": ""
+      }
+    },
+    "reason": "less shunting"
+  }
+]

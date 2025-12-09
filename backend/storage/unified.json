@@ -1,0 +1,1702 @@
+{
+  "trains": [
+    {
+      "id": "TM001",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-11-28",
+          "expiry_date": "2026-11-28",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-12-04",
+          "expiry_date": "2026-12-04",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-11-24",
+          "expiry_date": "2026-11-24",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1000",
+          "description": "Software major update",
+          "open_date": "2025-11-15",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Nike",
+          "total_exposure_hours": 153,
+          "completed_hours": 63,
+          "deadline": "2026-01-15",
+          "priority": 7,
+          "audience_profile": "{\"office\": 0.51, \"students\": 0.11, \"shoppers\": 0.18}",
+          "preferred_times": "12:00-17:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 10986.0,
+        "brake_pad": 8465.0,
+        "hvac": 9737.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-08",
+      "cleaning_duration": 3,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM002",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-10-15",
+          "expiry_date": "2026-10-15",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-11-03",
+          "expiry_date": "2025-11-03",
+          "status": "expired"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-07-15",
+          "expiry_date": "2026-07-15",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1001",
+          "description": "Interior deep cleaning",
+          "open_date": "2025-11-04",
+          "criticality": "low",
+          "estimated_hours": 2.1
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Apple",
+          "total_exposure_hours": 264,
+          "completed_hours": 126,
+          "deadline": "2026-02-16",
+          "priority": 6,
+          "audience_profile": "{\"office\": 0.47, \"students\": 0.32, \"shoppers\": 0.2}",
+          "preferred_times": "10:00-20:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 5976.0,
+        "brake_pad": 6284.0,
+        "hvac": 6826.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-23",
+      "cleaning_duration": 4,
+      "status": "maintenance",
+      "current_position": "IBL03-1"
+    },
+    {
+      "id": "TM003",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-04-20",
+          "expiry_date": "2026-04-20",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-04-10",
+          "expiry_date": "2026-04-10",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-04-26",
+          "expiry_date": "2026-04-26",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1002",
+          "description": "Software major update",
+          "open_date": "2025-11-20",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        },
+        {
+          "id": "JC1003",
+          "description": "Bogie alignment",
+          "open_date": "2025-11-12",
+          "criticality": "medium",
+          "estimated_hours": 3.8
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 14800.0,
+        "brake_pad": 12900.0,
+        "hvac": 14900.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-26",
+      "cleaning_duration": 5,
+      "status": "parking",
+      "current_position": "PT11-1"
+    },
+    {
+      "id": "TM004",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-06-21",
+          "expiry_date": "2026-06-21",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-06-12",
+          "expiry_date": "2026-06-12",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-06-27",
+          "expiry_date": "2026-06-27",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1004",
+          "description": "Software major update",
+          "open_date": "2025-11-26",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        },
+        {
+          "id": "JC1005",
+          "description": "Bogie alignment",
+          "open_date": "2025-11-17",
+          "criticality": "medium",
+          "estimated_hours": 3.8
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 12770.0,
+        "brake_pad": 12385.0,
+        "hvac": 11254.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-03",
+      "cleaning_duration": 6,
+      "status": "parking",
+      "current_position": "PT03-1"
+    },
+    {
+      "id": "TM005",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-05-23",
+          "expiry_date": "2026-05-23",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-05-19",
+          "expiry_date": "2026-05-19",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-05-13",
+          "expiry_date": "2026-05-13",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1006",
+          "description": "Safety system check",
+          "open_date": "2025-11-02",
+          "criticality": "low",
+          "estimated_hours": 1.5
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Pepsi",
+          "total_exposure_hours": 172,
+          "completed_hours": 87,
+          "deadline": "2026-02-15",
+          "priority": 2,
+          "audience_profile": "{\"office\": 0.64, \"students\": 0.38, \"shoppers\": 0.27}",
+          "preferred_times": "09:00-18:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 8000.0,
+        "brake_pad": 13100.0,
+        "hvac": 7500.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-02",
+      "cleaning_duration": 3,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM006",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-02-14",
+          "expiry_date": "2026-02-14",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-02-19",
+          "expiry_date": "2026-02-19",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-02-15",
+          "expiry_date": "2026-02-15",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1007",
+          "description": "HVAC system maintenance",
+          "open_date": "2025-11-06",
+          "criticality": "high",
+          "estimated_hours": 4.5
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Apple",
+          "total_exposure_hours": 300,
+          "completed_hours": 50,
+          "deadline": "2025-12-03",
+          "priority": 9,
+          "audience_profile": "{\"office\": 0.53, \"students\": 0.36, \"shoppers\": 0.32}",
+          "preferred_times": "14:00-20:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 13543.0,
+        "brake_pad": 12649.0,
+        "hvac": 13762.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-21",
+      "cleaning_duration": 3,
+      "status": "parking",
+      "current_position": "PT06-1"
+    },
+    {
+      "id": "TM007",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-08-23",
+          "expiry_date": "2026-08-23",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-09-02",
+          "expiry_date": "2026-09-02",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-08-22",
+          "expiry_date": "2026-08-22",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [
+        {
+          "brand": "Samsung",
+          "total_exposure_hours": 228,
+          "completed_hours": 93,
+          "deadline": "2026-02-11",
+          "priority": 1,
+          "audience_profile": "{\"office\": 0.46, \"students\": 0.21, \"shoppers\": 0.35}",
+          "preferred_times": "13:00-20:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 12669.0,
+        "brake_pad": 13258.0,
+        "hvac": 12973.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-10-29",
+      "cleaning_duration": 5,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM008",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-02-11",
+          "expiry_date": "2026-02-11",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-02-03",
+          "expiry_date": "2026-02-03",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-02-15",
+          "expiry_date": "2026-02-15",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [
+        {
+          "brand": "McDonald's",
+          "total_exposure_hours": 250,
+          "completed_hours": 80,
+          "deadline": "2025-12-06",
+          "priority": 10,
+          "audience_profile": "{\"office\": 0.62, \"students\": 0.3, \"shoppers\": 0.31}",
+          "preferred_times": "13:00-17:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 11600.0,
+        "brake_pad": 12500.0,
+        "hvac": 11900.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-19",
+      "cleaning_duration": 6,
+      "status": "parking",
+      "current_position": "PT08-1"
+    },
+    {
+      "id": "TM009",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-05-11",
+          "expiry_date": "2026-05-11",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-05-11",
+          "expiry_date": "2026-05-11",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-05-17",
+          "expiry_date": "2026-05-17",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1008",
+          "description": "Interior deep cleaning",
+          "open_date": "2025-11-04",
+          "criticality": "low",
+          "estimated_hours": 2.1
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "McDonald's",
+          "total_exposure_hours": 269,
+          "completed_hours": 60,
+          "deadline": "2026-02-07",
+          "priority": 1,
+          "audience_profile": "{\"office\": 0.59, \"students\": 0.17, \"shoppers\": 0.31}",
+          "preferred_times": "09:00-17:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 5594.0,
+        "brake_pad": 5365.0,
+        "hvac": 5082.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-15",
+      "cleaning_duration": 4,
+      "status": "parking",
+      "current_position": "PT02-1"
+    },
+    {
+      "id": "TM010",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-05-12",
+          "expiry_date": "2026-05-12",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-05-13",
+          "expiry_date": "2026-05-13",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-05-11",
+          "expiry_date": "2026-05-11",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [
+        {
+          "brand": "Pepsi",
+          "total_exposure_hours": 200,
+          "completed_hours": 30,
+          "deadline": "2025-12-10",
+          "priority": 8,
+          "audience_profile": "{\"office\": 0.52, \"students\": 0.21, \"shoppers\": 0.16}",
+          "preferred_times": "16:00-19:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 9787.0,
+        "brake_pad": 10131.0,
+        "hvac": 9840.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-21",
+      "cleaning_duration": 5,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM011",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-06-10",
+          "expiry_date": "2026-06-10",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-06-04",
+          "expiry_date": "2026-06-04",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-06-10",
+          "expiry_date": "2026-06-10",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1009",
+          "description": "Software major update",
+          "open_date": "2025-11-27",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Coca Cola",
+          "total_exposure_hours": 150,
+          "completed_hours": 98,
+          "deadline": "2026-02-15",
+          "priority": 6,
+          "audience_profile": "{\"office\": 0.63, \"students\": 0.23, \"shoppers\": 0.25}",
+          "preferred_times": "16:00-19:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 11700.0,
+        "brake_pad": 10300.0,
+        "hvac": 12000.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-23",
+      "cleaning_duration": 5,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM012",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-05-31",
+          "expiry_date": "2026-05-31",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-05-24",
+          "expiry_date": "2026-05-24",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-06-03",
+          "expiry_date": "2026-06-03",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1010",
+          "description": "Critical brake system failure",
+          "open_date": "2025-11-25",
+          "criticality": "critical",
+          "estimated_hours": 7.5
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "McDonald's",
+          "total_exposure_hours": 213,
+          "completed_hours": 153,
+          "deadline": "2026-01-25",
+          "priority": 7,
+          "audience_profile": "{\"office\": 0.3, \"students\": 0.15, \"shoppers\": 0.25}",
+          "preferred_times": "09:00-20:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 13907.0,
+        "brake_pad": 12604.0,
+        "hvac": 13615.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-24",
+      "cleaning_duration": 5,
+      "status": "maintenance",
+      "current_position": "IBL04-1"
+    },
+    {
+      "id": "TM013",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-05-07",
+          "expiry_date": "2026-05-07",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-05-06",
+          "expiry_date": "2026-05-06",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-05-10",
+          "expiry_date": "2026-05-10",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1011",
+          "description": "Routine inspection",
+          "open_date": "2025-11-06",
+          "criticality": "low",
+          "estimated_hours": 1.8
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 9744.0,
+        "brake_pad": 8338.0,
+        "hvac": 8008.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-07",
+      "cleaning_duration": 6,
+      "status": "parking",
+      "current_position": "PT04-1"
+    },
+    {
+      "id": "TM014",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-02-16",
+          "expiry_date": "2026-02-16",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-02-23",
+          "expiry_date": "2026-02-23",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-02-07",
+          "expiry_date": "2026-02-07",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1012",
+          "description": "HVAC system maintenance",
+          "open_date": "2025-10-30",
+          "criticality": "high",
+          "estimated_hours": 4.5
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Samsung",
+          "total_exposure_hours": 265,
+          "completed_hours": 62,
+          "deadline": "2026-01-24",
+          "priority": 7,
+          "audience_profile": "{\"office\": 0.59, \"students\": 0.38, \"shoppers\": 0.18}",
+          "preferred_times": "15:00-20:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 6317.0,
+        "brake_pad": 7568.0,
+        "hvac": 6803.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-23",
+      "cleaning_duration": 5,
+      "status": "parking",
+      "current_position": "PT05-1"
+    },
+    {
+      "id": "TM015",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-11-20",
+          "expiry_date": "2025-11-20",
+          "status": "expired"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-09-15",
+          "expiry_date": "2026-09-15",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-08-22",
+          "expiry_date": "2026-08-22",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1013",
+          "description": "Interior deep cleaning",
+          "open_date": "2025-11-25",
+          "criticality": "low",
+          "estimated_hours": 2.1
+        },
+        {
+          "id": "JC1014",
+          "description": "Safety system check",
+          "open_date": "2025-10-30",
+          "criticality": "low",
+          "estimated_hours": 1.5
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Adidas",
+          "total_exposure_hours": 270,
+          "completed_hours": 150,
+          "deadline": "2025-12-18",
+          "priority": 9,
+          "audience_profile": "{\"office\": 0.48, \"students\": 0.29, \"shoppers\": 0.39}",
+          "preferred_times": "14:00-18:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 11188.0,
+        "brake_pad": 11698.0,
+        "hvac": 12265.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-22",
+      "cleaning_duration": 4,
+      "status": "maintenance",
+      "current_position": "IBL02-1"
+    },
+    {
+      "id": "TM016",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-02-19",
+          "expiry_date": "2026-02-19",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-02-27",
+          "expiry_date": "2026-02-27",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-02-12",
+          "expiry_date": "2026-02-12",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1015",
+          "description": "Bogie alignment",
+          "open_date": "2025-11-21",
+          "criticality": "medium",
+          "estimated_hours": 3.8
+        },
+        {
+          "id": "JC1016",
+          "description": "Software major update",
+          "open_date": "2025-11-14",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 9765.0,
+        "brake_pad": 8405.0,
+        "hvac": 10201.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-26",
+      "cleaning_duration": 3,
+      "status": "parking",
+      "current_position": "PT10-1"
+    },
+    {
+      "id": "TM017",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-03-19",
+          "expiry_date": "2026-03-19",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-03-22",
+          "expiry_date": "2026-03-22",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-03-16",
+          "expiry_date": "2026-03-16",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1017",
+          "description": "Software major update",
+          "open_date": "2025-11-23",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        },
+        {
+          "id": "JC1018",
+          "description": "HVAC system maintenance",
+          "open_date": "2025-10-31",
+          "criticality": "high",
+          "estimated_hours": 4.5
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Burger King",
+          "total_exposure_hours": 182,
+          "completed_hours": 114,
+          "deadline": "2026-01-10",
+          "priority": 4,
+          "audience_profile": "{\"office\": 0.66, \"students\": 0.31, \"shoppers\": 0.38}",
+          "preferred_times": "13:00-19:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 13408.0,
+        "brake_pad": 12733.0,
+        "hvac": 13046.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-10",
+      "cleaning_duration": 4,
+      "status": "parking",
+      "current_position": "PT09-1"
+    },
+    {
+      "id": "TM018",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-11-13",
+          "expiry_date": "2025-11-13",
+          "status": "expired"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-11-11",
+          "expiry_date": "2025-11-11",
+          "status": "expired"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-11-16",
+          "expiry_date": "2025-11-16",
+          "status": "expired"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1019",
+          "description": "Software major update",
+          "open_date": "2025-11-15",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        },
+        {
+          "id": "JC1020",
+          "description": "Bogie alignment",
+          "open_date": "2025-11-12",
+          "criticality": "medium",
+          "estimated_hours": 3.8
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Pepsi",
+          "total_exposure_hours": 212,
+          "completed_hours": 113,
+          "deadline": "2026-02-04",
+          "priority": 5,
+          "audience_profile": "{\"office\": 0.54, \"students\": 0.15, \"shoppers\": 0.35}",
+          "preferred_times": "13:00-17:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 6496.0,
+        "brake_pad": 5548.0,
+        "hvac": 5740.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-26",
+      "cleaning_duration": 3,
+      "status": "maintenance",
+      "current_position": "IBL01-1"
+    },
+    {
+      "id": "TM019",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-01-31",
+          "expiry_date": "2026-01-31",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-02-06",
+          "expiry_date": "2026-02-06",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-01-30",
+          "expiry_date": "2026-01-30",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 10800.0,
+        "brake_pad": 10100.0,
+        "hvac": 11100.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-26",
+      "cleaning_duration": 5,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM020",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-01-18",
+          "expiry_date": "2026-01-18",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-01-25",
+          "expiry_date": "2026-01-25",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-01-13",
+          "expiry_date": "2026-01-13",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1021",
+          "description": "Software major update",
+          "open_date": "2025-11-10",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 9589.0,
+        "brake_pad": 8424.0,
+        "hvac": 8078.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-27",
+      "cleaning_duration": 4,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM021",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-11-19",
+          "expiry_date": "2026-11-19",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-11-24",
+          "expiry_date": "2026-11-24",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-11-22",
+          "expiry_date": "2026-11-22",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 7534.0,
+        "brake_pad": 6222.0,
+        "hvac": 7819.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-08",
+      "cleaning_duration": 4,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM022",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-10-31",
+          "expiry_date": "2026-10-31",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-10-28",
+          "expiry_date": "2026-10-28",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-10-31",
+          "expiry_date": "2026-10-31",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1022",
+          "description": "HVAC system maintenance",
+          "open_date": "2025-11-12",
+          "criticality": "high",
+          "estimated_hours": 4.5
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 13094.0,
+        "brake_pad": 12503.0,
+        "hvac": 13493.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-07",
+      "cleaning_duration": 4,
+      "status": "out_for_duty",
+      "current_position": null
+    },
+    {
+      "id": "TM023",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-10-31",
+          "expiry_date": "2026-10-31",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-10-29",
+          "expiry_date": "2026-10-29",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-11-08",
+          "expiry_date": "2026-11-08",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1023",
+          "description": "Interior deep cleaning",
+          "open_date": "2025-11-27",
+          "criticality": "low",
+          "estimated_hours": 2.1
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Pepsi",
+          "total_exposure_hours": 233,
+          "completed_hours": 108,
+          "deadline": "2026-01-29",
+          "priority": 1,
+          "audience_profile": "{\"office\": 0.6, \"students\": 0.12, \"shoppers\": 0.37}",
+          "preferred_times": "10:00-20:00"
+        }
+      ],
+      "current_mileage": {
+        "bogie": 12109.0,
+        "brake_pad": 11061.0,
+        "hvac": 12175.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-22",
+      "cleaning_duration": 3,
+      "status": "parking",
+      "current_position": "PT07-1"
+    },
+    {
+      "id": "TM024",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-06-16",
+          "expiry_date": "2026-06-16",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-06-07",
+          "expiry_date": "2026-06-07",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-06-23",
+          "expiry_date": "2026-06-23",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1024",
+          "description": "Software major update",
+          "open_date": "2025-11-11",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        },
+        {
+          "id": "JC1025",
+          "description": "HVAC system maintenance",
+          "open_date": "2025-11-27",
+          "criticality": "high",
+          "estimated_hours": 4.5
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 13593.0,
+        "brake_pad": 12504.0,
+        "hvac": 13903.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-16",
+      "cleaning_duration": 2,
+      "status": "parking",
+      "current_position": "PT01-1"
+    },
+    {
+      "id": "TM025",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-06-13",
+          "expiry_date": "2026-06-13",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-06-20",
+          "expiry_date": "2026-06-20",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-06-20",
+          "expiry_date": "2026-06-20",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1026",
+          "description": "Software major update",
+          "open_date": "2025-11-22",
+          "criticality": "high",
+          "estimated_hours": 5.1
+        },
+        {
+          "id": "JC1027",
+          "description": "Bogie alignment",
+          "open_date": "2025-11-22",
+          "criticality": "medium",
+          "estimated_hours": 3.8
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 10524.0,
+        "brake_pad": 9136.0,
+        "hvac": 9206.0
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-04",
+      "cleaning_duration": 2,
+      "status": "out_for_duty",
+      "current_position": null
+    }
+  ],
+  "depot_layout": {
+    "parking_tracks": [
+      {
+        "id": "PT01",
+        "capacity": 2,
+        "current_trains": [
+          "TM024"
+        ]
+      },
+      {
+        "id": "PT02",
+        "capacity": 2,
+        "current_trains": [
+          "TM009"
+        ]
+      },
+      {
+        "id": "PT03",
+        "capacity": 2,
+        "current_trains": [
+          "TM004"
+        ]
+      },
+      {
+        "id": "PT04",
+        "capacity": 2,
+        "current_trains": [
+          "TM013"
+        ]
+      },
+      {
+        "id": "PT05",
+        "capacity": 2,
+        "current_trains": [
+          "TM014"
+        ]
+      },
+      {
+        "id": "PT06",
+        "capacity": 2,
+        "current_trains": [
+          "TM006"
+        ]
+      },
+      {
+        "id": "PT07",
+        "capacity": 2,
+        "current_trains": [
+          "TM023"
+        ]
+      },
+      {
+        "id": "PT08",
+        "capacity": 2,
+        "current_trains": [
+          "TM008"
+        ]
+      },
+      {
+        "id": "PT09",
+        "capacity": 2,
+        "current_trains": [
+          "TM017"
+        ]
+      },
+      {
+        "id": "PT10",
+        "capacity": 2,
+        "current_trains": [
+          "TM016"
+        ]
+      },
+      {
+        "id": "PT11",
+        "capacity": 2,
+        "current_trains": [
+          "TM003"
+        ]
+      },
+      {
+        "id": "PT12",
+        "capacity": 2,
+        "current_trains": []
+      }
+    ],
+    "ibl_bays": [
+      {
+        "id": "IBL01",
+        "capacity": 1,
+        "current_trains": [
+          "TM018"
+        ]
+      },
+      {
+        "id": "IBL02",
+        "capacity": 1,
+        "current_trains": [
+          "TM015"
+        ]
+      },
+      {
+        "id": "IBL03",
+        "capacity": 1,
+        "current_trains": [
+          "TM002"
+        ]
+      },
+      {
+        "id": "IBL04",
+        "capacity": 1,
+        "current_trains": [
+          "TM012"
+        ]
+      },
+      {
+        "id": "IBL05",
+        "capacity": 1,
+        "current_trains": []
+      }
+    ],
+    "exit_points": [
+      "MAIN_LINE"
+    ],
+    "connections": {
+      "IBL01": [
+        "IBL01_NODE"
+      ],
+      "IBL02": [
+        "IBL02_NODE"
+      ],
+      "IBL03": [
+        "IBL03_NODE"
+      ],
+      "IBL04": [
+        "IBL04_NODE"
+      ],
+      "IBL05": [
+        "IBL05_NODE"
+      ],
+      "IBL01_NODE": [
+        "IBL01",
+        "IBL02",
+        "IBL_CONVERGE_1"
+      ],
+      "IBL02_NODE": [
+        "IBL01",
+        "IBL02",
+        "IBL_CONVERGE_1"
+      ],
+      "IBL03_NODE": [
+        "IBL03",
+        "IBL04",
+        "IBL_CONVERGE_2"
+      ],
+      "IBL04_NODE": [
+        "IBL03",
+        "IBL04",
+        "IBL_CONVERGE_2"
+      ],
+      "IBL05_NODE": [
+        "IBL05",
+        "IBL_CONVERGE_3"
+      ],
+      "IBL_CONVERGE_1": [
+        "IBL01_NODE",
+        "IBL02_NODE",
+        "IBL_MAIN_CONVERGE"
+      ],
+      "IBL_CONVERGE_2": [
+        "IBL03_NODE",
+        "IBL04_NODE",
+        "IBL_MAIN_CONVERGE"
+      ],
+      "IBL_CONVERGE_3": [
+        "IBL05_NODE",
+        "IBL_MAIN_CONVERGE"
+      ],
+      "IBL_MAIN_CONVERGE": [
+        "IBL_CONVERGE_1",
+        "IBL_CONVERGE_2",
+        "IBL_CONVERGE_3",
+        "MAIN_FUNNEL"
+      ],
+      "PT01": [
+        "PT01_NODE"
+      ],
+      "PT02": [
+        "PT02_NODE"
+      ],
+      "PT03": [
+        "PT03_NODE"
+      ],
+      "PT04": [
+        "PT04_NODE"
+      ],
+      "PT05": [
+        "PT05_NODE"
+      ],
+      "PT06": [
+        "PT06_NODE"
+      ],
+      "PT07": [
+        "PT07_NODE"
+      ],
+      "PT08": [
+        "PT08_NODE"
+      ],
+      "PT09": [
+        "PT09_NODE"
+      ],
+      "PT10": [
+        "PT10_NODE"
+      ],
+      "PT11": [
+        "PT11_NODE"
+      ],
+      "PT12": [
+        "PT12_NODE"
+      ],
+      "PT01_NODE": [
+        "PT01",
+        "PT02",
+        "PARK_CONVERGE_1"
+      ],
+      "PT02_NODE": [
+        "PT01",
+        "PT02",
+        "PARK_CONVERGE_1"
+      ],
+      "PT03_NODE": [
+        "PT03",
+        "PT04",
+        "PARK_CONVERGE_2"
+      ],
+      "PT04_NODE": [
+        "PT03",
+        "PT04",
+        "PARK_CONVERGE_2"
+      ],
+      "PT05_NODE": [
+        "PT05",
+        "PT06",
+        "PARK_CONVERGE_3"
+      ],
+      "PT06_NODE": [
+        "PT05",
+        "PT06",
+        "PARK_CONVERGE_3"
+      ],
+      "PT07_NODE": [
+        "PT07",
+        "PT08",
+        "PARK_CONVERGE_4"
+      ],
+      "PT08_NODE": [
+        "PT07",
+        "PT08",
+        "PARK_CONVERGE_4"
+      ],
+      "PT09_NODE": [
+        "PT09",
+        "PT10",
+        "PARK_CONVERGE_5"
+      ],
+      "PT10_NODE": [
+        "PT09",
+        "PT10",
+        "PARK_CONVERGE_5"
+      ],
+      "PT11_NODE": [
+        "PT11",
+        "PT12",
+        "PARK_CONVERGE_6"
+      ],
+      "PT12_NODE": [
+        "PT11",
+        "PT12",
+        "PARK_CONVERGE_6"
+      ],
+      "PARK_CONVERGE_1": [
+        "PT01_NODE",
+        "PT02_NODE",
+        "PARK_MAIN_CONVERGE_1"
+      ],
+      "PARK_CONVERGE_2": [
+        "PT03_NODE",
+        "PT04_NODE",
+        "PARK_MAIN_CONVERGE_1"
+      ],
+      "PARK_CONVERGE_3": [
+        "PT05_NODE",
+        "PT06_NODE",
+        "PARK_MAIN_CONVERGE_2"
+      ],
+      "PARK_CONVERGE_4": [
+        "PT07_NODE",
+        "PT08_NODE",
+        "PARK_MAIN_CONVERGE_2"
+      ],
+      "PARK_CONVERGE_5": [
+        "PT09_NODE",
+        "PT10_NODE",
+        "PARK_MAIN_CONVERGE_3"
+      ],
+      "PARK_CONVERGE_6": [
+        "PT11_NODE",
+        "PT12_NODE",
+        "PARK_MAIN_CONVERGE_3"
+      ],
+      "PARK_MAIN_CONVERGE_1": [
+        "PARK_CONVERGE_1",
+        "PARK_CONVERGE_2",
+        "MAIN_FUNNEL"
+      ],
+      "PARK_MAIN_CONVERGE_2": [
+        "PARK_CONVERGE_3",
+        "PARK_CONVERGE_4",
+        "MAIN_FUNNEL"
+      ],
+      "PARK_MAIN_CONVERGE_3": [
+        "PARK_CONVERGE_5",
+        "PARK_CONVERGE_6",
+        "MAIN_FUNNEL"
+      ],
+      "MAIN_FUNNEL": [
+        "PARK_MAIN_CONVERGE_1",
+        "PARK_MAIN_CONVERGE_2",
+        "PARK_MAIN_CONVERGE_3",
+        "IBL_MAIN_CONVERGE",
+        "MAIN_LINE"
+      ],
+      "MAIN_LINE": [
+        "MAIN_FUNNEL"
+      ]
+    }
+  },
+  "cleaning_slots": [
+    {
+      "id": "CS01",
+      "available": true,
+      "available_from": "2025-12-09 15:07:39"
+    },
+    {
+      "id": "CS02",
+      "available": true,
+      "available_from": "2025-12-09 15:07:39"
+    },
+    {
+      "id": "CS03",
+      "available": true,
+      "available_from": "2025-12-09 15:07:39"
+    }
+  ],
+  "cleaning_crew_available": 3,
+  "date": "2025-12-09",
+  "required_trains": 18,
+  "standby_trains": 4
+}

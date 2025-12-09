@@ -1,0 +1,38 @@
+{
+  "suggestions": [
+    {
+      "from_train": "TM010",
+      "to_train": "TM001",
+      "reason": "Similar to your override on 2025-09-29T20:17:19.373843, you prioritized minimizing shunting. Train TM010 is currently scheduled in PT08 slot 7, and swapping it with standby train TM001 (currently in PT01 position 2) could reduce shunting if TM001 can be positioned more favorably without impacting other operational needs, mirroring your preference for shunting reduction.",
+      "confidence": "high",
+      "historical_pattern": "Minimize shunting",
+      "pattern_match": "Similar to override #3 and #4 from 2025-09-29",
+      "learning_source": "historical_patterns",
+      "historical_basis": "Based on analysis of 5 past overrides"
+    },
+    {
+      "from_train": "TM010",
+      "to_train": "TM008",
+      "reason": "Your historical overrides have shown a tendency to address trains with 'Needs attention' or 'Overdue maintenance' alerts, as seen in your consideration of TM001 and TM015 in past scenarios. While TM010 has 'Good condition', standby train TM008 also has 'Moderate condition'. If TM010 has any subtle readiness issues or if TM008 has a more favorable configuration for operational efficiency (e.g., bay position), a swap could align with your pattern of optimizing train assignments based on readiness nuances.",
+      "confidence": "medium",
+      "historical_pattern": "Readiness and maintenance optimization",
+      "pattern_match": "Reflects general concern for train condition and operational efficiency seen in multiple overrides",
+      "learning_source": "historical_patterns",
+      "historical_basis": "Based on analysis of 5 past overrides"
+    },
+    {
+      "from_train": "TM020",
+      "to_train": "TM007",
+      "reason": "In your override on 2025-12-08T19:24:02.617069, you prioritized a train with high readiness and a critical branding urgency. Although TM020 is scheduled and has a 'Moderate condition', standby train TM007 has a 'Overdue maintenance' alert and is in 'Moderate condition'. If TM020's readiness score is slightly lower than TM007's potential operational benefit (e.g., if TM007 is required for a specific route or has a better bay position for its next service), a swap could be considered to address the maintenance concern proactively, aligning with your prioritization of train health.",
+      "confidence": "medium",
+      "historical_pattern": "Prioritizing train readiness and addressing maintenance",
+      "pattern_match": "Echoes the logic in the override on 2025-12-08 where readiness and condition were key factors",
+      "learning_source": "historical_patterns",
+      "historical_basis": "Based on analysis of 5 past overrides"
+    }
+  ],
+  "generated_at": "2025-12-09T02:36:16.953141",
+  "source": "ai_pattern_analysis",
+  "historical_basis": "Analyzed 5 past overrides",
+  "total_overrides_history": 5
+}

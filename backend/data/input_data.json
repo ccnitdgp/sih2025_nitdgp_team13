@@ -1,0 +1,1553 @@
+{
+  "trains": [
+    {
+      "id": "TM001",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-11-28",
+          "expiry_date": "2026-11-09",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-04-14",
+          "expiry_date": "2026-10-16",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-10-12",
+          "expiry_date": "2025-12-05",
+          "status": "expired"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC5559",
+          "description": "Control panel calibration",
+          "open_date": "2025-11-16",
+          "criticality": "high",
+          "estimated_hours": 6.335002052411277
+        },
+        {
+          "id": "JC6883",
+          "description": "Interior cleaning",
+          "open_date": "2025-11-30",
+          "criticality": "low",
+          "estimated_hours": 5.228012097162468
+        },
+        {
+          "id": "JC4438",
+          "description": "Handrail maintenance",
+          "open_date": "2025-11-24",
+          "criticality": "medium",
+          "estimated_hours": 2.4239412778040728
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Coca-Cola",
+          "total_exposure_hours": 93,
+          "completed_hours": 93,
+          "deadline": "2025-12-23",
+          "priority": 8
+        }
+      ],
+      "current_mileage": {
+        "bogie": 12156.098125385279,
+        "brake_pad": 7152.090245594717,
+        "hvac": 12755.211629252843
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-29",
+      "cleaning_duration": 4,
+      "status": "ibl",
+      "current_position": "PT12-1"
+    },
+    {
+      "id": "TM002",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-02-26",
+          "expiry_date": "2026-11-27",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-01-06",
+          "expiry_date": "2026-05-09",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-02-26",
+          "expiry_date": "2026-10-22",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC3372",
+          "description": "Window seal replacement",
+          "open_date": "2025-11-30",
+          "criticality": "high",
+          "estimated_hours": 1.6982084520495455
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Pepsi",
+          "total_exposure_hours": 86,
+          "completed_hours": 7,
+          "deadline": "2026-01-08",
+          "priority": 4
+        }
+      ],
+      "current_mileage": {
+        "bogie": 9431.100092855475,
+        "brake_pad": 6236.061956230078,
+        "hvac": 14740.177307418744
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-04",
+      "cleaning_duration": 3,
+      "status": "parking",
+      "current_position": "PT07-1"
+    },
+    {
+      "id": "TM003",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-07-26",
+          "expiry_date": "2026-05-08",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-07-27",
+          "expiry_date": "2025-12-04",
+          "status": "expired"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-03-28",
+          "expiry_date": "2026-11-26",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 10760.330225859661,
+        "brake_pad": 11148.16195668803,
+        "hvac": 9498.314747260707
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-05",
+      "cleaning_duration": 2,
+      "status": "ibl",
+      "current_position": "PT07-1"
+    },
+    {
+      "id": "TM004",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-03-27",
+          "expiry_date": "2025-11-19",
+          "status": "expired"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-07-27",
+          "expiry_date": "2026-10-17",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-01-29",
+          "expiry_date": "2026-11-05",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC7072",
+          "description": "Dashboard polishing",
+          "open_date": "2025-12-07",
+          "criticality": "low",
+          "estimated_hours": 1.2807828336988534
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 8341.643242864866,
+        "brake_pad": 6170.411401377102,
+        "hvac": 13169.225586651202
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-07",
+      "cleaning_duration": 4,
+      "status": "ibl",
+      "current_position": "PT09-1"
+    },
+    {
+      "id": "TM005",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-06-25",
+          "expiry_date": "2026-08-25",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-07-05",
+          "expiry_date": "2026-02-04",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-02-20",
+          "expiry_date": "2026-06-08",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC6449",
+          "description": "Flooring replacement",
+          "open_date": "2025-11-08",
+          "criticality": "medium",
+          "estimated_hours": 1.2752133130775583
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Google",
+          "total_exposure_hours": 111,
+          "completed_hours": 79,
+          "deadline": "2025-12-16",
+          "priority": 3
+        }
+      ],
+      "current_mileage": {
+        "bogie": 14325.841518045549,
+        "brake_pad": 10119.866340347326,
+        "hvac": 10522.126353706351
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-02",
+      "cleaning_duration": 4,
+      "status": "parking",
+      "current_position": "PT10-1"
+    },
+    {
+      "id": "TM006",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-03-27",
+          "expiry_date": "2026-05-05",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-06-24",
+          "expiry_date": "2026-06-24",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-08-28",
+          "expiry_date": "2025-11-25",
+          "status": "expired"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 10581.007499805663,
+        "brake_pad": 8390.751796888128,
+        "hvac": 10991.340904704362
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-04",
+      "cleaning_duration": 3,
+      "status": "ibl",
+      "current_position": "PT12-1"
+    },
+    {
+      "id": "TM007",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-12-10",
+          "expiry_date": "2026-08-03",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-04-05",
+          "expiry_date": "2026-01-13",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-01-10",
+          "expiry_date": "2026-06-11",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 9309.173468069574,
+        "brake_pad": 6543.423346389439,
+        "hvac": 14141.821209395714
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-01",
+      "cleaning_duration": 3,
+      "status": "parking",
+      "current_position": "PT01-1"
+    },
+    {
+      "id": "TM008",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-08-27",
+          "expiry_date": "2026-10-01",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-08-14",
+          "expiry_date": "2026-11-21",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-03-27",
+          "expiry_date": "2026-07-13",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC4098",
+          "description": "Minor cosmetic fixes",
+          "open_date": "2025-11-26",
+          "criticality": "low",
+          "estimated_hours": 4.919449882195371
+        },
+        {
+          "id": "JC1211",
+          "description": "Lighting system repair",
+          "open_date": "2025-11-29",
+          "criticality": "high",
+          "estimated_hours": 7.30982673825189
+        },
+        {
+          "id": "JC3805",
+          "description": "Paint touch-up",
+          "open_date": "2025-11-17",
+          "criticality": "medium",
+          "estimated_hours": 7.412391184180103
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Google",
+          "total_exposure_hours": 59,
+          "completed_hours": 37,
+          "deadline": "2026-02-04",
+          "priority": 2
+        }
+      ],
+      "current_mileage": {
+        "bogie": 10297.786411837002,
+        "brake_pad": 7423.829999966452,
+        "hvac": 14076.42953829258
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-07",
+      "cleaning_duration": 4,
+      "status": "in_service",
+      "current_position": "PT12-1"
+    },
+    {
+      "id": "TM009",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-10-07",
+          "expiry_date": "2026-10-24",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-06-14",
+          "expiry_date": "2026-09-02",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-11-23",
+          "expiry_date": "2026-09-30",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1116",
+          "description": "Interior cleaning",
+          "open_date": "2025-11-18",
+          "criticality": "low",
+          "estimated_hours": 2.4606836758426427
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 13883.78749852189,
+        "brake_pad": 9178.718554957715,
+        "hvac": 10992.78895492245
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-07",
+      "cleaning_duration": 3,
+      "status": "standby",
+      "current_position": "PT01-1"
+    },
+    {
+      "id": "TM010",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-08-01",
+          "expiry_date": "2026-04-13",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-09-08",
+          "expiry_date": "2025-11-22",
+          "status": "expired"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-11-30",
+          "expiry_date": "2025-11-08",
+          "status": "expired"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC7270",
+          "description": "Minor cosmetic fixes",
+          "open_date": "2025-12-05",
+          "criticality": "low",
+          "estimated_hours": 6.292254654632412
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Coca-Cola",
+          "total_exposure_hours": 55,
+          "completed_hours": 23,
+          "deadline": "2026-01-16",
+          "priority": 8
+        }
+      ],
+      "current_mileage": {
+        "bogie": 11774.934846959593,
+        "brake_pad": 10177.12423407001,
+        "hvac": 9235.586724281484
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-01",
+      "cleaning_duration": 2,
+      "status": "ibl",
+      "current_position": "PT03-1"
+    },
+    {
+      "id": "TM011",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-03-03",
+          "expiry_date": "2026-06-27",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-10-17",
+          "expiry_date": "2026-04-09",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-08-26",
+          "expiry_date": "2026-04-23",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1210",
+          "description": "Flooring replacement",
+          "open_date": "2025-11-12",
+          "criticality": "medium",
+          "estimated_hours": 4.644259366249646
+        },
+        {
+          "id": "JC6987",
+          "description": "Interior cleaning",
+          "open_date": "2025-11-28",
+          "criticality": "low",
+          "estimated_hours": 1.6546427296317034
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 9413.291894219015,
+        "brake_pad": 6162.413976608654,
+        "hvac": 9692.906342469825
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-30",
+      "cleaning_duration": 4,
+      "status": "in_service",
+      "current_position": "PT05-1"
+    },
+    {
+      "id": "TM012",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-07-14",
+          "expiry_date": "2026-05-12",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-04-01",
+          "expiry_date": "2025-11-18",
+          "status": "expired"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-02-02",
+          "expiry_date": "2025-11-30",
+          "status": "expired"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC9623",
+          "description": "Dashboard polishing",
+          "open_date": "2025-12-02",
+          "criticality": "low",
+          "estimated_hours": 3.007758057736928
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 9260.868604773796,
+        "brake_pad": 11242.79719542494,
+        "hvac": 11686.251853158534
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-30",
+      "cleaning_duration": 2,
+      "status": "ibl",
+      "current_position": "PT11-1"
+    },
+    {
+      "id": "TM013",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-09-01",
+          "expiry_date": "2026-06-01",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-06-08",
+          "expiry_date": "2026-06-18",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-07-27",
+          "expiry_date": "2026-09-13",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC4172",
+          "description": "Seat upholstery repair",
+          "open_date": "2025-11-08",
+          "criticality": "medium",
+          "estimated_hours": 6.840256497117923
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 13593.2051474736,
+        "brake_pad": 6837.016676996597,
+        "hvac": 13244.24454425462
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-04",
+      "cleaning_duration": 4,
+      "status": "in_service",
+      "current_position": "PT12-1"
+    },
+    {
+      "id": "TM014",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-08-08",
+          "expiry_date": "2026-05-03",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-11-02",
+          "expiry_date": "2026-11-10",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-10-20",
+          "expiry_date": "2026-05-25",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC5940",
+          "description": "Dashboard polishing",
+          "open_date": "2025-11-29",
+          "criticality": "low",
+          "estimated_hours": 2.1885511886151345
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 10581.668739274863,
+        "brake_pad": 11238.055067219575,
+        "hvac": 12808.842321243246
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-07",
+      "cleaning_duration": 3,
+      "status": "standby",
+      "current_position": "PT07-1"
+    },
+    {
+      "id": "TM015",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-07-20",
+          "expiry_date": "2025-11-13",
+          "status": "expired"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-12-25",
+          "expiry_date": "2026-07-01",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-08-22",
+          "expiry_date": "2026-07-17",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC5781",
+          "description": "Control panel calibration",
+          "open_date": "2025-11-25",
+          "criticality": "high",
+          "estimated_hours": 5.798196443102021
+        },
+        {
+          "id": "JC2694",
+          "description": "Window seal replacement",
+          "open_date": "2025-11-28",
+          "criticality": "high",
+          "estimated_hours": 6.550067886012265
+        },
+        {
+          "id": "JC3035",
+          "description": "Paint touch-up",
+          "open_date": "2025-11-19",
+          "criticality": "medium",
+          "estimated_hours": 3.3929949266392154
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Samsung",
+          "total_exposure_hours": 147,
+          "completed_hours": 88,
+          "deadline": "2026-01-16",
+          "priority": 9
+        }
+      ],
+      "current_mileage": {
+        "bogie": 12914.756924017398,
+        "brake_pad": 6963.385741495781,
+        "hvac": 9260.33412374592
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-05",
+      "cleaning_duration": 4,
+      "status": "ibl",
+      "current_position": "PT02-1"
+    },
+    {
+      "id": "TM016",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-08-03",
+          "expiry_date": "2025-11-11",
+          "status": "expired"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-07-08",
+          "expiry_date": "2026-07-22",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-12-08",
+          "expiry_date": "2026-03-15",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1308",
+          "description": "Minor cosmetic fixes",
+          "open_date": "2025-11-09",
+          "criticality": "low",
+          "estimated_hours": 4.369728107099772
+        },
+        {
+          "id": "JC6103",
+          "description": "Handrail maintenance",
+          "open_date": "2025-11-27",
+          "criticality": "medium",
+          "estimated_hours": 1.9442975708180077
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 13878.311380086447,
+        "brake_pad": 9773.786030179223,
+        "hvac": 9007.525691525712
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-29",
+      "cleaning_duration": 4,
+      "status": "ibl",
+      "current_position": null
+    },
+    {
+      "id": "TM017",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-07-08",
+          "expiry_date": "2026-03-25",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-09-22",
+          "expiry_date": "2026-08-24",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-06-08",
+          "expiry_date": "2026-06-28",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [
+        {
+          "brand": "Coca-Cola",
+          "total_exposure_hours": 62,
+          "completed_hours": 57,
+          "deadline": "2025-12-29",
+          "priority": 8
+        }
+      ],
+      "current_mileage": {
+        "bogie": 11079.85651280329,
+        "brake_pad": 7096.867358305662,
+        "hvac": 9557.289459010846
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-30",
+      "cleaning_duration": 4,
+      "status": "standby",
+      "current_position": null
+    },
+    {
+      "id": "TM018",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-07-25",
+          "expiry_date": "2025-11-17",
+          "status": "expired"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-09-06",
+          "expiry_date": "2025-11-19",
+          "status": "expired"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-09-30",
+          "expiry_date": "2026-09-01",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1176",
+          "description": "Seat upholstery repair",
+          "open_date": "2025-11-30",
+          "criticality": "medium",
+          "estimated_hours": 4.476208688745121
+        },
+        {
+          "id": "JC7389",
+          "description": "Dashboard polishing",
+          "open_date": "2025-12-04",
+          "criticality": "low",
+          "estimated_hours": 6.292314542234499
+        },
+        {
+          "id": "JC3592",
+          "description": "Dashboard polishing",
+          "open_date": "2025-11-16",
+          "criticality": "low",
+          "estimated_hours": 7.469716914248349
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Pepsi",
+          "total_exposure_hours": 90,
+          "completed_hours": 88,
+          "deadline": "2026-01-24",
+          "priority": 9
+        }
+      ],
+      "current_mileage": {
+        "bogie": 13148.199386551241,
+        "brake_pad": 10292.56229369752,
+        "hvac": 11271.264421936887
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-02",
+      "cleaning_duration": 4,
+      "status": "ibl",
+      "current_position": null
+    },
+    {
+      "id": "TM019",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-12-29",
+          "expiry_date": "2026-03-01",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-05-15",
+          "expiry_date": "2025-12-01",
+          "status": "expired"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-01-23",
+          "expiry_date": "2026-02-19",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC4426",
+          "description": "Minor cosmetic fixes",
+          "open_date": "2025-12-01",
+          "criticality": "low",
+          "estimated_hours": 3.207617758584609
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Apple",
+          "total_exposure_hours": 66,
+          "completed_hours": 40,
+          "deadline": "2025-12-16",
+          "priority": 8
+        }
+      ],
+      "current_mileage": {
+        "bogie": 13275.342450714168,
+        "brake_pad": 6305.784966367022,
+        "hvac": 13564.093619691479
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-04",
+      "cleaning_duration": 3,
+      "status": "ibl",
+      "current_position": null
+    },
+    {
+      "id": "TM020",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-06-07",
+          "expiry_date": "2026-08-28",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-11-11",
+          "expiry_date": "2026-10-20",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-08-18",
+          "expiry_date": "2026-01-12",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1951",
+          "description": "Minor cosmetic fixes",
+          "open_date": "2025-11-28",
+          "criticality": "low",
+          "estimated_hours": 3.464328720125546
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Apple",
+          "total_exposure_hours": 145,
+          "completed_hours": 87,
+          "deadline": "2025-12-15",
+          "priority": 10
+        }
+      ],
+      "current_mileage": {
+        "bogie": 10468.956328046614,
+        "brake_pad": 9094.016042122348,
+        "hvac": 9000.794127265492
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-03",
+      "cleaning_duration": 3,
+      "status": "standby",
+      "current_position": null
+    },
+    {
+      "id": "TM021",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-05-02",
+          "expiry_date": "2026-09-05",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-06-11",
+          "expiry_date": "2026-07-19",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-10-01",
+          "expiry_date": "2026-03-01",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC4699",
+          "description": "Lighting system repair",
+          "open_date": "2025-11-19",
+          "criticality": "high",
+          "estimated_hours": 3.3842643963182755
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 12373.725406436952,
+        "brake_pad": 7193.3439140723385,
+        "hvac": 9583.264775632972
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-07",
+      "cleaning_duration": 3,
+      "status": "standby",
+      "current_position": null
+    },
+    {
+      "id": "TM022",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-07-25",
+          "expiry_date": "2026-05-30",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-03-29",
+          "expiry_date": "2026-03-02",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-07-06",
+          "expiry_date": "2026-03-22",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC1647",
+          "description": "AC unit maintenance",
+          "open_date": "2025-11-16",
+          "criticality": "high",
+          "estimated_hours": 3.6233226341911178
+        }
+      ],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 12125.430099497622,
+        "brake_pad": 10648.85725855663,
+        "hvac": 10773.881038269807
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-02",
+      "cleaning_duration": 4,
+      "status": "in_service",
+      "current_position": null
+    },
+    {
+      "id": "TM023",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-02-26",
+          "expiry_date": "2026-02-06",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2024-08-23",
+          "expiry_date": "2026-02-10",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-08-31",
+          "expiry_date": "2026-02-25",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC3897",
+          "description": "Minor cosmetic fixes",
+          "open_date": "2025-11-10",
+          "criticality": "low",
+          "estimated_hours": 3.386918884232534
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Coca-Cola",
+          "total_exposure_hours": 55,
+          "completed_hours": 5,
+          "deadline": "2026-01-15",
+          "priority": 8
+        }
+      ],
+      "current_mileage": {
+        "bogie": 8074.8072357496385,
+        "brake_pad": 10755.83981774431,
+        "hvac": 14123.029868334994
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-06",
+      "cleaning_duration": 3,
+      "status": "in_service",
+      "current_position": null
+    },
+    {
+      "id": "TM024",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2024-12-21",
+          "expiry_date": "2026-04-12",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-02-27",
+          "expiry_date": "2026-09-06",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2025-01-12",
+          "expiry_date": "2026-09-19",
+          "status": "valid"
+        }
+      },
+      "job_cards": [],
+      "branding_contracts": [],
+      "current_mileage": {
+        "bogie": 13251.708299500602,
+        "brake_pad": 11621.892382967577,
+        "hvac": 13996.078349220035
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-11-30",
+      "cleaning_duration": 2,
+      "status": "parking",
+      "current_position": null
+    },
+    {
+      "id": "TM025",
+      "fitness_certificates": {
+        "rolling_stock": {
+          "department": "rolling_stock",
+          "issue_date": "2025-07-14",
+          "expiry_date": "2026-03-04",
+          "status": "valid"
+        },
+        "signalling": {
+          "department": "signalling",
+          "issue_date": "2025-08-13",
+          "expiry_date": "2026-01-21",
+          "status": "valid"
+        },
+        "telecom": {
+          "department": "telecom",
+          "issue_date": "2024-08-12",
+          "expiry_date": "2026-02-01",
+          "status": "valid"
+        }
+      },
+      "job_cards": [
+        {
+          "id": "JC5911",
+          "description": "Paint touch-up",
+          "open_date": "2025-11-15",
+          "criticality": "medium",
+          "estimated_hours": 7.901313462077754
+        },
+        {
+          "id": "JC6949",
+          "description": "Minor cosmetic fixes",
+          "open_date": "2025-11-29",
+          "criticality": "low",
+          "estimated_hours": 7.270121644732151
+        }
+      ],
+      "branding_contracts": [
+        {
+          "brand": "Microsoft",
+          "total_exposure_hours": 149,
+          "completed_hours": 78,
+          "deadline": "2025-12-22",
+          "priority": 6
+        }
+      ],
+      "current_mileage": {
+        "bogie": 12783.807421454716,
+        "brake_pad": 10112.688061121313,
+        "hvac": 12047.471047812644
+      },
+      "maintenance_thresholds": {
+        "bogie": 15000,
+        "brake_pad": 13000,
+        "hvac": 15000
+      },
+      "last_deep_cleaning": "2025-12-03",
+      "cleaning_duration": 2,
+      "status": "parking",
+      "current_position": null
+    }
+  ],
+  "cleaning_slots": [
+    {
+      "id": "CS01",
+      "available": true,
+      "available_from": "2025-12-08 22:39:10"
+    },
+    {
+      "id": "CS02",
+      "available": true,
+      "available_from": "2025-12-08 22:39:10"
+    },
+    {
+      "id": "CS03",
+      "available": true,
+      "available_from": "2025-12-08 22:39:10"
+    }
+  ],
+  "depot_layout": {
+    "parking_tracks": [
+      {
+        "id": "PT01",
+        "capacity": 2,
+        "current_trains": [
+          "TM015",
+          "TM009"
+        ]
+      },
+      {
+        "id": "PT02",
+        "capacity": 2,
+        "current_trains": [
+          "TM003"
+        ]
+      },
+      {
+        "id": "PT03",
+        "capacity": 2,
+        "current_trains": [
+          "TM025"
+        ]
+      },
+      {
+        "id": "PT04",
+        "capacity": 2,
+        "current_trains": [
+          "TM002"
+        ]
+      },
+      {
+        "id": "PT05",
+        "capacity": 2,
+        "current_trains": []
+      },
+      {
+        "id": "PT06",
+        "capacity": 2,
+        "current_trains": [
+          "TM015",
+          "TM020"
+        ]
+      },
+      {
+        "id": "PT07",
+        "capacity": 2,
+        "current_trains": [
+          "TM002",
+          "TM023"
+        ]
+      },
+      {
+        "id": "PT08",
+        "capacity": 2,
+        "current_trains": []
+      },
+      {
+        "id": "PT09",
+        "capacity": 2,
+        "current_trains": [
+          "TM022",
+          "TM008"
+        ]
+      },
+      {
+        "id": "PT10",
+        "capacity": 2,
+        "current_trains": [
+          "TM015",
+          "TM023"
+        ]
+      },
+      {
+        "id": "PT11",
+        "capacity": 2,
+        "current_trains": [
+          "TM003",
+          "TM008"
+        ]
+      },
+      {
+        "id": "PT12",
+        "capacity": 2,
+        "current_trains": []
+      }
+    ],
+    "ibl_bays": [
+      "IBL01",
+      "IBL02",
+      "IBL03",
+      "IBL04",
+      "IBL05"
+    ],
+    "exit_points": [
+      "EXIT01",
+      "EXIT02"
+    ],
+    "connections": {
+      "PT01": [
+        "PT02",
+        "IBL01",
+        "IBL02",
+        "EXIT01"
+      ],
+      "PT02": [
+        "PT01",
+        "PT03",
+        "IBL01",
+        "IBL02",
+        "EXIT01"
+      ],
+      "PT03": [
+        "PT02",
+        "PT04",
+        "IBL01",
+        "IBL02",
+        "EXIT01"
+      ],
+      "PT04": [
+        "PT03",
+        "PT05",
+        "EXIT01"
+      ],
+      "PT05": [
+        "PT04",
+        "PT06",
+        "EXIT01"
+      ],
+      "PT06": [
+        "PT05",
+        "PT07",
+        "EXIT01"
+      ],
+      "PT07": [
+        "PT06",
+        "PT08",
+        "EXIT02"
+      ],
+      "PT08": [
+        "PT07",
+        "PT09",
+        "EXIT02"
+      ],
+      "PT09": [
+        "PT08",
+        "PT10",
+        "EXIT02"
+      ],
+      "PT10": [
+        "PT09",
+        "PT11",
+        "IBL04",
+        "IBL05",
+        "EXIT02"
+      ],
+      "PT11": [
+        "PT10",
+        "PT12",
+        "IBL04",
+        "IBL05",
+        "EXIT02"
+      ],
+      "PT12": [
+        "PT11",
+        "IBL04",
+        "IBL05",
+        "EXIT02"
+      ],
+      "IBL01": [
+        "IBL02",
+        "PT01",
+        "PT02",
+        "PT03"
+      ],
+      "IBL02": [
+        "IBL01",
+        "IBL03",
+        "PT01",
+        "PT02",
+        "PT03"
+      ],
+      "IBL03": [
+        "IBL02",
+        "IBL04",
+        "PT10",
+        "PT11",
+        "PT12"
+      ],
+      "IBL04": [
+        "IBL03",
+        "IBL05",
+        "PT10",
+        "PT11",
+        "PT12"
+      ],
+      "IBL05": [
+        "IBL04",
+        "PT10",
+        "PT11",
+        "PT12"
+      ],
+      "EXIT01": [
+        "PT01",
+        "PT02",
+        "PT03",
+        "PT04",
+        "PT05",
+        "PT06"
+      ],
+      "EXIT02": [
+        "PT07",
+        "PT08",
+        "PT09",
+        "PT10",
+        "PT11",
+        "PT12"
+      ]
+    }
+  },
+  "date": "2025-12-08",
+  "required_trains": 18,
+  "standby_trains": 4,
+  "cleaning_crew_available": 3
+}
